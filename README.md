@@ -1,17 +1,20 @@
-## Michelle Thompson | Data Analytics & Data Science Portfolio👋
+# Michelle Thompson | Data Analytics & Data Science Portfolio
 
-Welcome! I specialize in bridging **business analytics, relational database architecture, and predictive machine learning** to solve complex operational challenges. 
+Welcome! I specialize in bridging **business analytics, relational database architecture, and predictive machine learning** to solve complex operational challenges.
 
-🎓 **Education:** M.S. in Cybersecurity & Business Analytics (In Progress) • BBA in Management Information Systems • Certificate in Business Analytics
+| Credential / Area | Details |
+| :--- | :--- |
+| 🎓 **Education** | M.S. in Cybersecurity & Business Analytics (In Progress) • BBA in Management Information Systems • Certificate in Business Analytics |
+| 🛠️ **Core Stack** | SQL • Python (Pandas, Matplotlib, Scikit-Learn) • Power BI • Tableau • Excel Solver • Git |
 
-🛠️ **Core Stack:** SQL • Python (Pandas, Matplotlib, Scikit-Learn) • Power BI • Tableau • Excel Solver • Git
 ---
+
 ## 📊 Interactive Analytics Gallery
 
 [Explore My Interactive Analytics Gallery](https://mgc0918.github.io/)
 
-A dedicated showcase for Excel, Tableau, Power BI,
-Python visualizations, and interactive analytics applications.
+A dedicated showcase for Excel, Tableau, Power BI, Python visualizations, and interactive analytics applications.
+
 ---
 
 ## 🚀 Flagship End-to-End Projects
