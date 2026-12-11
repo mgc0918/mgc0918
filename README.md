@@ -23,7 +23,7 @@ A dedicated showcase for Excel, Tableau, Power BI, Python visualizations, and in
 
 <!-- SYNC:PROJECTS:START -->
 
-## 🚀 Flagship End-to-End Projects
+## 🚀 Flagship Analytics Projects
 
 ### 1. 🏥 [Healthcare Operations & Readmission Risk Engine](https://github.com/MGC0918/healthcare-operations-readmission-risk-engine)
 
