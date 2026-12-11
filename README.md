@@ -10,7 +10,7 @@ Welcome! I specialize in bridging **business analytics, relational database arch
 
 ## 🚀 Flagship End-to-End Projects
 
-### 1. 🏥 [Healthcare Operations & Readmission Risk Engine](./healthcare-operations-end-to-end-analytics)
+### 1. 🏥[Healthcare Operations & Readmission Risk Engine](https://github.com/mgc0918/healthcare-operations-readmission-risk-engine)
 **Tech Stack:** `SQL` `Python (Pandas, Matplotlib, Scikit-Learn)` `Power BI` `Excel`
 * **The Business Problem:** High 30-day patient readmission rates and billing outliers across emergency and elective departments.
 * **The Solution:** 
@@ -20,7 +20,7 @@ Welcome! I specialize in bridging **business analytics, relational database arch
 
 ---
 
-### 2. 📊 [Customer Segmentation & Predictive Churn Pipeline](./customer-segmentation-analytics)
+### 2. 📊 [Customer Segmentation](https://github.com/mgc0918/customer-segmentation-analytics)
 **Tech Stack:** `SQL` `Python (Pandas, Matplotlib, Scikit-Learn)` `Power BI` `Excel`
 * **The Business Problem:** Identifying high-value customer segments and predicting service churn before revenue loss occurs.
 * **The Solution:** 
@@ -29,7 +29,7 @@ Welcome! I specialize in bridging **business analytics, relational database arch
 
 ---
 
-### 3. 🔐 [Suspicious Login & Anomaly Detection Analytics](./security-anomaly-analytics)
+### 3. 🔐[Security Anomaly Analytics](https://github.com/mgc0918/security-anomaly-analytics)
 **Tech Stack:** `Python` `SQL` `Machine Learning`
 * **The Business Problem:** Detecting anomalous authentication patterns and potential credential compromise across enterprise logs.
 * **The Solution:** Combined SQL log aggregation with anomaly detection modeling to flag high-risk login attempts by geolocation, time-of-day, and failure velocity.
